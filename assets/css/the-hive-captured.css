@@ -1,0 +1,627 @@
+/* Styles captured from the live The Hive pages (read-only snapshot, unused rules pruned). */
+.anticon { display: inline-block; color: inherit; font-style: normal; line-height: 0; text-align: center; text-transform: none; vertical-align: -0.125em; text-rendering: optimizelegibility; -webkit-font-smoothing: antialiased; }
+.anticon > * { line-height: 1; }
+.anticon svg { display: inline-block; }
+.anticon::before { display: none; }
+@-webkit-keyframes loadingCircle { 
+  100% { transform: rotate(360deg); }
+}
+@keyframes loadingCircle { 
+  100% { transform: rotate(360deg); }
+}
+:where(.css-1wtszwf) a { color: rgb(243, 207, 51); text-decoration: none; background-color: transparent; outline: none; cursor: pointer; transition: color 0.3s; }
+:where(.css-1wtszwf) a:hover { color: rgb(243, 207, 51); }
+:where(.css-1wtszwf) a:active { color: rgb(204, 167, 33); }
+:where(.css-1wtszwf) a:active, :where(.css-1wtszwf) a:hover { text-decoration: underline; outline: 0px; }
+:where(.css-1wtszwf) a:focus { text-decoration: none; outline: 0px; }
+:where(.css-1wtszwf).ant-spin-nested-loading { position: relative; }
+:where(.css-1wtszwf).ant-spin-nested-loading .ant-spin-container { position: relative; transition: opacity 0.3s; }
+:where(.css-1wtszwf).ant-spin-nested-loading .ant-spin-container::after { position: absolute; top: 0px; inset-inline: 0px; bottom: 0px; z-index: 10; width: 100%; height: 100%; background: rgb(255, 255, 255); opacity: 0; transition: 0.3s; content: ""; pointer-events: none; }
+@keyframes css-1wtszwf-antSpinMove { 
+  100% { opacity: 1; }
+}
+@keyframes css-1wtszwf-antRotate { 
+  100% { transform: rotate(405deg); }
+}
+:where(.css-1wtszwf).ant-btn { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-btn::before, :where(.css-1wtszwf).ant-btn::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-btn [class^="ant-btn"], :where(.css-1wtszwf).ant-btn [class*=" ant-btn"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-btn [class^="ant-btn"]::before, :where(.css-1wtszwf).ant-btn [class*=" ant-btn"]::before, :where(.css-1wtszwf).ant-btn [class^="ant-btn"]::after, :where(.css-1wtszwf).ant-btn [class*=" ant-btn"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-btn { outline: none; position: relative; display: inline-block; font-weight: 400; white-space: nowrap; text-align: center; background: transparent; border: 1px solid transparent; cursor: pointer; transition: 0.2s cubic-bezier(0.645, 0.045, 0.355, 1); user-select: none; touch-action: manipulation; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-btn > span { display: inline-block; }
+:where(.css-1wtszwf).ant-btn .ant-btn-icon { line-height: 0; }
+:where(.css-1wtszwf).ant-btn:not(.ant-btn-icon-only) > .ant-btn-icon.ant-btn-loading-icon, :where(.css-1wtszwf).ant-btn:not(.ant-btn-icon-only) > .ant-btn-icon:not(:last-child) { margin-inline-end: 8px; }
+:where(.css-1wtszwf).ant-btn.ant-btn-two-chinese-chars > :not(.anticon) { margin-inline-end: -0.34em; letter-spacing: 0.34em; }
+:where(.css-1wtszwf).ant-btn { font-size: 14px; line-height: 1.57143; height: 40px; padding: 8px 15px; border-radius: 2px; }
+:where(.css-1wtszwf).ant-btn.ant-btn-icon-only { width: 40px; padding-inline: 0px; }
+:where(.css-1wtszwf).ant-btn.ant-btn-icon-only .anticon { font-size: 16px; }
+:where(.css-1wtszwf).ant-btn-default { background: rgb(255, 255, 255); border-color: rgb(167, 158, 158); color: rgb(86, 85, 86); box-shadow: rgba(52, 52, 60, 0.02) 0px 2px 0px; }
+:where(.css-1wtszwf).ant-btn-default:not(:disabled):not(.ant-btn-disabled):hover { color: rgb(255, 231, 94); border-color: rgb(255, 231, 94); background: rgb(255, 255, 255); }
+:where(.css-1wtszwf).ant-btn-default:not(:disabled):not(.ant-btn-disabled):active { color: rgb(204, 167, 33); border-color: rgb(204, 167, 33); background: rgb(255, 255, 255); }
+:where(.css-1wtszwf).ant-btn-primary { color: rgb(255, 255, 255); background: rgb(243, 207, 51); box-shadow: rgba(255, 255, 5, 0.06) 0px 2px 0px; }
+:where(.css-1wtszwf).ant-btn-primary:not(:disabled):not(.ant-btn-disabled):hover { color: rgb(255, 255, 255); background: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-btn-primary:not(:disabled):not(.ant-btn-disabled):active { color: rgb(255, 255, 255); background: rgb(204, 167, 33); }
+:where(.css-1wtszwf).ant-btn-link { color: rgb(243, 207, 51); }
+:where(.css-1wtszwf).ant-btn-link:not(:disabled):not(.ant-btn-disabled):hover { color: rgb(243, 207, 51); background: transparent; }
+:where(.css-1wtszwf).ant-btn-link:not(:disabled):not(.ant-btn-disabled):active { color: rgb(204, 167, 33); }
+:where(.css-1wtszwf).ant-layout { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-layout::before, :where(.css-1wtszwf).ant-layout::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-layout [class^="ant-layout"], :where(.css-1wtszwf).ant-layout [class*=" ant-layout"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-layout [class^="ant-layout"]::before, :where(.css-1wtszwf).ant-layout [class*=" ant-layout"]::before, :where(.css-1wtszwf).ant-layout [class^="ant-layout"]::after, :where(.css-1wtszwf).ant-layout [class*=" ant-layout"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-layout { display: flex; flex: 1 1 auto; flex-direction: column; min-height: 0px; background: rgb(248, 248, 248); }
+:where(.css-1wtszwf).ant-layout, :where(.css-1wtszwf).ant-layout * { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-layout .ant-layout-header, :where(.css-1wtszwf).ant-layout.ant-layout-footer { flex: 0 0 auto; }
+:where(.css-1wtszwf).ant-layout-header { height: 80px; padding: 0px 62.5px; color: rgb(86, 85, 86); line-height: 80px; background: rgb(0, 21, 41); }
+:where(.css-1wtszwf).ant-layout-footer { padding: 30px 62.5px; color: rgb(86, 85, 86); font-size: 14px; background: rgb(248, 248, 248); }
+:where(.css-1wtszwf).ant-layout-content { flex: 1 1 auto; min-height: 0px; }
+@keyframes css-1wtszwf-antFadeIn { 
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+@keyframes css-1wtszwf-antFadeOut { 
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes css-1wtszwf-antZoomIn { 
+  0% { transform: scale(0.2); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes css-1wtszwf-antZoomOut { 
+  0% { transform: scale(1); }
+  100% { transform: scale(0.2); opacity: 0; }
+}
+:where(.css-1wtszwf)[class^="ant-input"], :where(.css-1wtszwf)[class*=" ant-input"] { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-input"]::before, :where(.css-1wtszwf)[class*=" ant-input"]::before, :where(.css-1wtszwf)[class^="ant-input"]::after, :where(.css-1wtszwf)[class*=" ant-input"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-input"] [class^="ant-input"], :where(.css-1wtszwf)[class*=" ant-input"] [class^="ant-input"], :where(.css-1wtszwf)[class^="ant-input"] [class*=" ant-input"], :where(.css-1wtszwf)[class*=" ant-input"] [class*=" ant-input"] { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-input"] [class^="ant-input"]::before, :where(.css-1wtszwf)[class*=" ant-input"] [class^="ant-input"]::before, :where(.css-1wtszwf)[class^="ant-input"] [class*=" ant-input"]::before, :where(.css-1wtszwf)[class*=" ant-input"] [class*=" ant-input"]::before, :where(.css-1wtszwf)[class^="ant-input"] [class^="ant-input"]::after, :where(.css-1wtszwf)[class*=" ant-input"] [class^="ant-input"]::after, :where(.css-1wtszwf)[class^="ant-input"] [class*=" ant-input"]::after, :where(.css-1wtszwf)[class*=" ant-input"] [class*=" ant-input"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-input { box-sizing: border-box; margin: 0px; padding: 8px 11px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; position: relative; display: inline-block; width: 100%; min-width: 0px; border-radius: 2px; transition: 0.2s; }
+:where(.css-1wtszwf).ant-input::placeholder { color: rgba(52, 52, 60, 0.25); user-select: none; }
+:where(.css-1wtszwf).ant-input-outlined { background: rgb(255, 255, 255); border-width: 1px; border-style: solid; border-color: rgb(167, 158, 158); }
+:where(.css-1wtszwf).ant-input-outlined:hover { border-color: rgb(255, 231, 94); background-color: rgb(255, 255, 255); }
+:where(.css-1wtszwf).ant-input-outlined:focus, :where(.css-1wtszwf).ant-input-outlined:focus-within { border-color: rgb(243, 207, 51); box-shadow: rgba(255, 255, 5, 0.06) 0px 0px 0px 2px; outline: 0px; background-color: rgb(255, 255, 255); }
+:where(.css-1wtszwf).ant-input-textarea-affix-wrapper.ant-input-affix-wrapper .ant-input-suffix > :not(:last-child) { margin-inline: 0px; }
+:where(.css-1wtszwf).ant-input-affix-wrapper { position: relative; display: inline-flex; width: 100%; min-width: 0px; padding: 8px 11px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; border-radius: 2px; transition: 0.2s; }
+:where(.css-1wtszwf).ant-input-affix-wrapper::placeholder { color: rgba(52, 52, 60, 0.25); user-select: none; }
+:where(.css-1wtszwf).ant-input-affix-wrapper:not(.ant-input-disabled):hover { z-index: 1; }
+:where(.css-1wtszwf).ant-input-affix-wrapper-focused, :where(.css-1wtszwf).ant-input-affix-wrapper:focus { z-index: 1; }
+:where(.css-1wtszwf).ant-input-affix-wrapper > input.ant-input { padding: 0px; font-size: inherit; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; border-radius: 0px; outline: none; background: transparent; color: inherit; }
+:where(.css-1wtszwf).ant-input-affix-wrapper > input.ant-input:focus { box-shadow: none !important; }
+:where(.css-1wtszwf).ant-input-affix-wrapper::before { display: inline-block; width: 0px; visibility: hidden; content: " "; }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-prefix, :where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-suffix { display: flex; flex: 0 0 auto; align-items: center; }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-prefix > :not(:last-child), :where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-suffix > :not(:last-child) { margin-inline-end: 8px; }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-suffix { margin-inline-start: 4px; }
+:where(.css-1wtszwf).ant-input-group { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; position: relative; display: table; width: 100%; border-collapse: separate; border-spacing: 0px; }
+:where(.css-1wtszwf).ant-input-group .ant-input-group-addon, :where(.css-1wtszwf).ant-input-group .ant-input-group-wrap { display: table-cell; width: 1px; white-space: nowrap; vertical-align: middle; }
+:where(.css-1wtszwf).ant-input-group .ant-input-group-addon:not(:first-child):not(:last-child), :where(.css-1wtszwf).ant-input-group .ant-input-group-wrap:not(:first-child):not(:last-child) { border-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group .ant-input-group-addon { position: relative; padding: 0px 11px; color: rgb(86, 85, 86); font-weight: normal; font-size: 14px; text-align: center; border-radius: 2px; transition: 0.3s; line-height: 1; }
+:where(.css-1wtszwf).ant-input-group .ant-input { width: 100%; margin-bottom: 0px; text-align: inherit; }
+:where(.css-1wtszwf).ant-input-group .ant-input:focus { z-index: 1; border-inline-end-width: 1px; }
+:where(.css-1wtszwf).ant-input-group .ant-input:hover { z-index: 1; border-inline-end-width: 1px; }
+:where(.css-1wtszwf).ant-input-group > .ant-input:first-child, :where(.css-1wtszwf).ant-input-group .ant-input-group-addon:first-child { border-start-end-radius: 0px; border-end-end-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group > .ant-input-affix-wrapper:not(:first-child) .ant-input { border-start-start-radius: 0px; border-end-start-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group > .ant-input-affix-wrapper:not(:last-child) .ant-input { border-start-end-radius: 0px; border-end-end-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group > .ant-input:last-child, :where(.css-1wtszwf).ant-input-group .ant-input-group-addon:last-child { border-start-start-radius: 0px; border-end-start-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group .ant-input-affix-wrapper:not(:last-child) { border-start-end-radius: 0px; border-end-end-radius: 0px; }
+.ant-input-search :where(.css-1wtszwf).ant-input-group .ant-input-affix-wrapper:not(:last-child) { border-start-start-radius: 2px; border-end-start-radius: 2px; }
+:where(.css-1wtszwf).ant-input-group .ant-input-affix-wrapper:not(:first-child), .ant-input-search :where(.css-1wtszwf).ant-input-group .ant-input-affix-wrapper:not(:first-child) { border-start-start-radius: 0px; border-end-start-radius: 0px; }
+:where(.css-1wtszwf).ant-input-group.ant-input-group-compact > :not(:last-child) { margin-inline-end: -1px; border-inline-end-width: 1px; }
+:where(.css-1wtszwf).ant-input-group.ant-input-group-compact > :first-child, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-select:first-child > .ant-select-selector, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-select-auto-complete:first-child .ant-input, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-cascader-picker:first-child .ant-input { border-start-start-radius: 2px; border-end-start-radius: 2px; }
+:where(.css-1wtszwf).ant-input-group.ant-input-group-compact > :last-child, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-select:last-child > .ant-select-selector, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-cascader-picker:last-child .ant-input, :where(.css-1wtszwf).ant-input-group.ant-input-group-compact > .ant-cascader-picker-focused:last-child .ant-input { border-inline-end-width: 1px; border-start-end-radius: 2px; border-end-end-radius: 2px; }
+:where(.css-1wtszwf).ant-input-group-wrapper { display: inline-block; width: 100%; text-align: start; vertical-align: top; }
+:where(.css-1wtszwf).ant-input-group-wrapper-outlined .ant-input-group-addon { background: rgba(52, 52, 60, 0.02); border: 1px solid rgb(167, 158, 158); }
+:where(.css-1wtszwf).ant-input-group-wrapper-outlined .ant-input-group-addon:first-child { border-inline-end: 0px; }
+:where(.css-1wtszwf).ant-input-group-wrapper-outlined .ant-input-group-addon:last-child { border-inline-start: 0px; }
+:where(.css-1wtszwf).ant-input-search .ant-input:hover, :where(.css-1wtszwf).ant-input-search .ant-input:focus { border-color: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-input-search .ant-input-affix-wrapper { border-radius: 0px; }
+:where(.css-1wtszwf).ant-input-search > .ant-input-group > .ant-input-group-addon:last-child { inset-inline-start: -1px; padding: 0px; border: 0px; }
+:where(.css-1wtszwf).ant-input-search > .ant-input-group > .ant-input-group-addon:last-child .ant-input-search-button { margin-inline-end: -1px; padding-top: 0px; padding-bottom: 0px; border-start-start-radius: 0px; border-start-end-radius: 2px; border-end-end-radius: 2px; border-end-start-radius: 0px; box-shadow: none; }
+:where(.css-1wtszwf).ant-input-search > .ant-input-group > .ant-input-group-addon:last-child .ant-input-search-button:not(.ant-btn-primary) { color: rgba(52, 52, 60, 0.45); }
+:where(.css-1wtszwf).ant-input-search > .ant-input-group > .ant-input-group-addon:last-child .ant-input-search-button:not(.ant-btn-primary):hover { color: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-input-search > .ant-input-group > .ant-input-group-addon:last-child .ant-input-search-button:not(.ant-btn-primary):active { color: rgb(204, 167, 33); }
+:where(.css-1wtszwf).ant-input-search .ant-input-search-button { height: 40px; }
+:where(.css-1wtszwf).ant-input-search .ant-input-search-button:hover, :where(.css-1wtszwf).ant-input-search .ant-input-search-button:focus { z-index: 1; }
+:where(.css-1wtszwf).ant-col { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-col::before, :where(.css-1wtszwf).ant-col::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-col [class^="ant-col"], :where(.css-1wtszwf).ant-col [class*=" ant-col"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-col [class^="ant-col"]::before, :where(.css-1wtszwf).ant-col [class*=" ant-col"]::before, :where(.css-1wtszwf).ant-col [class^="ant-col"]::after, :where(.css-1wtszwf).ant-col [class*=" ant-col"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-col { position: relative; max-width: 100%; min-height: 1px; }
+:where(.css-1wtszwf).ant-col-24 { --ant-display: block; display: var(--ant-display); flex: 0 0 100%; max-width: 100%; }
+:where(.css-1wtszwf).ant-col-order-3 { order: 3; }
+:where(.css-1wtszwf).ant-col-xs-24 { --ant-display: block; display: var(--ant-display); flex: 0 0 100%; max-width: 100%; }
+@media (min-width: 576px){:where(.css-1wtszwf).ant-col-sm-24 { --ant-display: block; display: var(--ant-display); flex: 0 0 100%; max-width: 100%; }}
+@media (min-width: 768px){:where(.css-1wtszwf).ant-col-md-24 { --ant-display: block; display: var(--ant-display); flex: 0 0 100%; max-width: 100%; }
+:where(.css-1wtszwf).ant-col-md-16 { --ant-display: block; display: var(--ant-display); flex: 0 0 66.6667%; max-width: 66.6667%; }
+:where(.css-1wtszwf).ant-col-md-8 { --ant-display: block; display: var(--ant-display); flex: 0 0 33.3333%; max-width: 33.3333%; }}
+@media (min-width: 992px){:where(.css-1wtszwf).ant-col-lg-16 { --ant-display: block; display: var(--ant-display); flex: 0 0 66.6667%; max-width: 66.6667%; }
+:where(.css-1wtszwf).ant-col-lg-13 { --ant-display: block; display: var(--ant-display); flex: 0 0 54.1667%; max-width: 54.1667%; }
+:where(.css-1wtszwf).ant-col-lg-8 { --ant-display: block; display: var(--ant-display); flex: 0 0 33.3333%; max-width: 33.3333%; }
+:where(.css-1wtszwf).ant-col-lg-7 { --ant-display: block; display: var(--ant-display); flex: 0 0 29.1667%; max-width: 29.1667%; }}
+@media (min-width: 1200px){:where(.css-1wtszwf).ant-col-xl-16 { --ant-display: block; display: var(--ant-display); flex: 0 0 66.6667%; max-width: 66.6667%; }
+:where(.css-1wtszwf).ant-col-xl-8 { --ant-display: block; display: var(--ant-display); flex: 0 0 33.3333%; max-width: 33.3333%; }}
+:where(.css-1wtszwf).ant-typography { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-typography::before, :where(.css-1wtszwf).ant-typography::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-typography [class^="ant-typography"], :where(.css-1wtszwf).ant-typography [class*=" ant-typography"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-typography [class^="ant-typography"]::before, :where(.css-1wtszwf).ant-typography [class*=" ant-typography"]::before, :where(.css-1wtszwf).ant-typography [class^="ant-typography"]::after, :where(.css-1wtszwf).ant-typography [class*=" ant-typography"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-typography { color: rgb(86, 85, 86); word-break: break-word; line-height: 1.57143; }
+div:where(.css-1wtszwf).ant-typography, :where(.css-1wtszwf).ant-typography p { margin-bottom: 1em; }
+h2:where(.css-1wtszwf).ant-typography, div:where(.css-1wtszwf).ant-typography-h2, div:where(.css-1wtszwf).ant-typography-h2 > textarea, :where(.css-1wtszwf).ant-typography h2 { margin-bottom: 0.5em; color: rgb(52, 52, 60); font-weight: 600; font-size: 30px; line-height: 1.26667; }
+h3:where(.css-1wtszwf).ant-typography, div:where(.css-1wtszwf).ant-typography-h3, div:where(.css-1wtszwf).ant-typography-h3 > textarea, :where(.css-1wtszwf).ant-typography h3 { margin-bottom: 0.5em; color: rgb(52, 52, 60); font-weight: 600; font-size: 24px; line-height: 1.33333; }
+:where(.css-1wtszwf).ant-typography + h1.ant-typography, :where(.css-1wtszwf).ant-typography + h2.ant-typography, :where(.css-1wtszwf).ant-typography + h3.ant-typography, :where(.css-1wtszwf).ant-typography + h4.ant-typography, :where(.css-1wtszwf).ant-typography + h5.ant-typography { margin-top: 1.2em; }
+:where(.css-1wtszwf).ant-typography strong { font-weight: 600; }
+a:where(.css-1wtszwf).ant-typography, :where(.css-1wtszwf).ant-typography a { color: rgb(243, 207, 51); text-decoration: none; outline: none; cursor: pointer; transition: color 0.3s; }
+a:where(.css-1wtszwf).ant-typography:focus, :where(.css-1wtszwf).ant-typography a:focus, a:where(.css-1wtszwf).ant-typography:hover, :where(.css-1wtszwf).ant-typography a:hover { color: rgb(243, 207, 51); }
+a:where(.css-1wtszwf).ant-typography:active, :where(.css-1wtszwf).ant-typography a:active { color: rgb(204, 167, 33); }
+a:where(.css-1wtszwf).ant-typography:active, :where(.css-1wtszwf).ant-typography a:active, a:where(.css-1wtszwf).ant-typography:hover, :where(.css-1wtszwf).ant-typography a:hover { text-decoration: underline; }
+:where(.css-1wtszwf).ant-typography-ellipsis-multiple-line { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+:where(.css-1wtszwf).ant-row { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-row::before, :where(.css-1wtszwf).ant-row::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-row [class^="ant-row"], :where(.css-1wtszwf).ant-row [class*=" ant-row"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-row [class^="ant-row"]::before, :where(.css-1wtszwf).ant-row [class*=" ant-row"]::before, :where(.css-1wtszwf).ant-row [class^="ant-row"]::after, :where(.css-1wtszwf).ant-row [class*=" ant-row"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-row { display: flex; flex-flow: wrap; min-width: 0px; }
+:where(.css-1wtszwf).ant-row::before, :where(.css-1wtszwf).ant-row::after { display: flex; }
+:where(.css-1wtszwf).ant-pagination { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-pagination::before, :where(.css-1wtszwf).ant-pagination::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-pagination [class^="ant-pagination"], :where(.css-1wtszwf).ant-pagination [class*=" ant-pagination"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-pagination [class^="ant-pagination"]::before, :where(.css-1wtszwf).ant-pagination [class*=" ant-pagination"]::before, :where(.css-1wtszwf).ant-pagination [class^="ant-pagination"]::after, :where(.css-1wtszwf).ant-pagination [class*=" ant-pagination"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-pagination { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; }
+:where(.css-1wtszwf).ant-pagination::after { display: block; clear: both; height: 0px; overflow: hidden; visibility: hidden; content: ""; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item { display: inline-block; min-width: 40px; height: 40px; margin-inline-end: 8px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; line-height: 38px; text-align: center; vertical-align: middle; list-style: none; background-color: transparent; border: 1px solid transparent; border-radius: 2px; outline: 0px; cursor: pointer; user-select: none; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item a { display: block; padding: 0px 6px; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item a:hover { text-decoration: none; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item:not(.ant-pagination-item-active):hover { transition: 0.2s; background-color: rgba(52, 52, 60, 0.06); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item:not(.ant-pagination-item-active):active { background-color: rgba(52, 52, 60, 0.15); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item-active { font-weight: 600; background-color: rgb(255, 255, 255); border-color: rgb(243, 207, 51); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item-active a { color: rgb(243, 207, 51); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item-active:hover { border-color: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-item-active:hover a { color: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev, :where(.css-1wtszwf).ant-pagination .ant-pagination-jump-prev, :where(.css-1wtszwf).ant-pagination .ant-pagination-jump-next { margin-inline-end: 8px; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev, :where(.css-1wtszwf).ant-pagination .ant-pagination-next, :where(.css-1wtszwf).ant-pagination .ant-pagination-jump-prev, :where(.css-1wtszwf).ant-pagination .ant-pagination-jump-next { display: inline-block; min-width: 40px; height: 40px; color: rgb(86, 85, 86); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; line-height: 40px; text-align: center; vertical-align: middle; list-style: none; border-radius: 2px; cursor: pointer; transition: 0.2s; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev, :where(.css-1wtszwf).ant-pagination .ant-pagination-next { font-family: Arial, Helvetica, sans-serif; outline: 0px; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev button, :where(.css-1wtszwf).ant-pagination .ant-pagination-next button { color: rgb(86, 85, 86); cursor: pointer; user-select: none; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev .ant-pagination-item-link, :where(.css-1wtszwf).ant-pagination .ant-pagination-next .ant-pagination-item-link { display: block; width: 100%; height: 100%; padding: 0px; font-size: 12px; text-align: center; background-color: transparent; border: 1px solid transparent; border-radius: 2px; outline: none; transition: 0.2s; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev:hover .ant-pagination-item-link, :where(.css-1wtszwf).ant-pagination .ant-pagination-next:hover .ant-pagination-item-link { background-color: rgba(52, 52, 60, 0.06); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev:active .ant-pagination-item-link, :where(.css-1wtszwf).ant-pagination .ant-pagination-next:active .ant-pagination-item-link { background-color: rgba(52, 52, 60, 0.15); }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-prev.ant-pagination-disabled:hover .ant-pagination-item-link, :where(.css-1wtszwf).ant-pagination .ant-pagination-next.ant-pagination-disabled:hover .ant-pagination-item-link { background-color: transparent; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-disabled, :where(.css-1wtszwf).ant-pagination .ant-pagination-disabled:hover { cursor: not-allowed; }
+:where(.css-1wtszwf).ant-pagination .ant-pagination-disabled .ant-pagination-item-link, :where(.css-1wtszwf).ant-pagination .ant-pagination-disabled:hover .ant-pagination-item-link { color: rgba(52, 52, 60, 0.25); cursor: not-allowed; }
+:where(.css-1wtszwf).ant-list { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-list::before, :where(.css-1wtszwf).ant-list::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-list [class^="ant-list"], :where(.css-1wtszwf).ant-list [class*=" ant-list"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-list [class^="ant-list"]::before, :where(.css-1wtszwf).ant-list [class*=" ant-list"]::before, :where(.css-1wtszwf).ant-list [class^="ant-list"]::after, :where(.css-1wtszwf).ant-list [class*=" ant-list"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-list { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; position: relative; }
+:where(.css-1wtszwf).ant-list * { outline: none; }
+:where(.css-1wtszwf).ant-list .ant-list-pagination { margin-block-start: 24px; }
+:where(.css-1wtszwf).ant-list .ant-list-pagination-align-end { text-align: end; }
+:where(.css-1wtszwf).ant-list .ant-list-items { margin: 0px; padding: 0px; list-style: none; }
+:where(.css-1wtszwf).ant-list .ant-list-item { display: flex; align-items: center; justify-content: space-between; padding: 12px 0px; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-list .ant-list-item .ant-list-item-meta { display: flex; flex: 1 1 0%; align-items: flex-start; max-width: 100%; }
+:where(.css-1wtszwf).ant-list .ant-list-item .ant-list-item-meta .ant-list-item-meta-content { flex: 1 0 0%; width: 0px; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-list .ant-list-item .ant-list-item-meta .ant-list-item-meta-title { margin: 0px 0px 4px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; }
+:where(.css-1wtszwf).ant-list .ant-list-item .ant-list-item-meta .ant-list-item-meta-description { color: rgba(52, 52, 60, 0.45); font-size: 14px; line-height: 1.57143; }
+:where(.css-1wtszwf).ant-list-split .ant-list-item { border-block-end: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-list-split .ant-list-item:last-child { border-block-end: none; }
+:where(.css-1wtszwf).ant-list-split.ant-list-something-after-last-item .ant-spin-container > .ant-list-items > .ant-list-item:last-child { border-block-end: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-list-lg .ant-list-item { padding: 16px 24px; }
+:where(.css-1wtszwf).ant-list-sm .ant-list-item { padding: 8px 16px; }
+@media screen and (max-width: 576px){:where(.css-1wtszwf).ant-list .ant-list-item { flex-wrap: wrap; }}
+:where(.css-1wtszwf).ant-divider { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-divider::before, :where(.css-1wtszwf).ant-divider::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-divider { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; border-block-start: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-divider-horizontal { display: flex; clear: both; width: 100%; min-width: 100%; margin: 24px 0px; }
+@keyframes css-1wtszwf-ant-skeleton-loading { 
+  0% { background-position: 100% 50%; }
+  100% { background-position: 0px 50%; }
+}
+:where(.css-1wtszwf).ant-space { display: inline-flex; }
+:where(.css-1wtszwf).ant-space-vertical { flex-direction: column; }
+:where(.css-1wtszwf).ant-space-align-center { align-items: center; }
+:where(.css-1wtszwf).ant-space-gap-row-small { row-gap: 8px; }
+:where(.css-1wtszwf).ant-space-gap-col-small { column-gap: 8px; }
+.anticon { display: inline-flex; align-items: center; color: inherit; font-style: normal; line-height: 0; text-align: center; text-transform: none; vertical-align: -0.125em; text-rendering: optimizelegibility; -webkit-font-smoothing: antialiased; }
+*, ::before, ::after { box-sizing: border-box; background-repeat: no-repeat; }
+::before, ::after { text-decoration: inherit; vertical-align: inherit; }
+:where(:root) { cursor: default; line-height: 1.5; overflow-wrap: break-word; tab-size: 4; -webkit-tap-highlight-color: transparent; text-size-adjust: 100%; }
+:where(body) { margin: 0px; }
+:where(dl, ol, ul) :where(dl, ol, ul) { margin: 0px; }
+:where(nav) :where(ol, ul) { list-style-type: none; padding: 0px; }
+:where(b, strong) { font-weight: bolder; }
+:where(audio, canvas, iframe, img, svg, video) { vertical-align: middle; }
+:where(svg:not([fill])) { fill: currentcolor; }
+:where(button, input, select) { margin: 0px; }
+:where(button, [type="button" i], [type="reset" i], [type="submit" i]) { appearance: button; }
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button { height: auto; }
+::-webkit-input-placeholder { color: inherit; opacity: 0.54; }
+::-webkit-search-decoration { appearance: none; }
+::-webkit-file-upload-button { appearance: button; font: inherit; }
+:where([aria-disabled="true" i], [disabled]) { cursor: not-allowed; }
+.ant-layout { min-height: 100vh; }
+.ant-select-selector, .ant-input, .ant-picker { background: white !important; }
+@keyframes dots { 
+  100% { clip-path: inset(0px -1ch 0px 0px); }
+}
+input::placeholder { color: rgb(136, 136, 136) !important; }
+button, .ant-btn, button, html [type="button"], [type="reset"], [type="submit"], .ant-form-item-control-input-content, .ant-form-item-control-input, .ant-form-item-control { appearance: none !important; }
+html { scroll-padding-top: 120px; }
+.ant-btn-primary { box-shadow: none; color: rgb(52, 52, 60); font-weight: 500; text-transform: uppercase; }
+h2.ant-typography {
+  font-size: 32px;
+  @media (max-width: 768px) {
+  font-size: 26px;
+}
+}
+.ant-row {
+  @media (max-width: 768px) {
+  padding: 5px;
+}
+}
+html, body { width: 100%; height: 100%; }
+*, ::before, ::after { box-sizing: border-box; }
+html { font-family: sans-serif; line-height: 1.15; text-size-adjust: 100%; -webkit-tap-highlight-color: rgba(0, 0, 0, 0); }
+body { margin: 0px; }
+[tabindex="-1"]:focus { outline: none; }
+h1, h2, h3, h4, h5, h6 { margin-top: 0px; margin-bottom: 0.5em; font-weight: 500; }
+input[type="text"], input[type="password"], input[type="number"], textarea { appearance: none; }
+ol, ul, dl { margin-top: 0px; margin-bottom: 1em; }
+b, strong { font-weight: bolder; }
+img { vertical-align: middle; border-style: none; }
+a, area, button, [role="button"], input:not([type="range"]), label, select, summary, textarea { touch-action: manipulation; }
+input, button, select, optgroup, textarea { margin: 0px; color: inherit; font-size: inherit; font-family: inherit; line-height: inherit; }
+button, input { overflow: visible; }
+button, select { text-transform: none; }
+button, html [type="button"], [type="reset"], [type="submit"] { appearance: button; }
+::-webkit-file-upload-button { font: inherit; appearance: button; }
+.main-layout-container { background-color: rgb(255, 255, 255); }
+.issue-main-content, .delete-image-wrapper { display: flex; flex-direction: row; justify-content: flex-start; align-items: center; }
+.button-group { display: inline-flex; justify-content: space-between; align-items: center; margin-right: 20px; }
+.article-list { padding: 0px; margin: 0px; list-style: none; }
+.article-list-item { padding: 15px 0px !important; margin: 10px 0px !important; border-bottom: 1px solid rgb(218, 218, 218) !important; }
+.main-content { display: flex; flex-direction: column; align-items: center; justify-content: center; max-width: 1200px; margin: 20px auto 0px; padding: 15px; background-color: rgb(255, 255, 255); }
+.main-content .ant-typography { margin-bottom: 10px; margin-top: 0px !important; }
+.buttons-container { margin-top: 20px; display: flex; justify-content: center; width: 100%; }
+.article-list .ant-typography { margin-bottom: 0px; max-width: 500px; overflow-wrap: break-word; }
+.article-list .article-list-item > a { width: 100%; }
+.article-list .article-image { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 600px){.article-list .article-image { margin-bottom: 20px !important; }}
+.article-list .article-list-item .article-title { color: rgb(52, 52, 60); transition: color 0.2s ease-in-out; }
+.article-list .article-list-item .article-image { transform: scale(1); transition: transform 0.3s ease-in-out; }
+.article-list .article-list-item:hover .article-title { color: rgb(243, 207, 51); }
+.article-list .article-list-item:hover .article-image { transform: scale(1.1); }
+.article-list .image-container { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; margin-bottom: 10px; }
+.article-list .article-image { position: absolute; top: 0px; left: 0px; width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease-in-out; }
+.article-list h4.article-tag { margin: 0px; font-size: 14px; color: rgb(63, 63, 63); background-color: rgb(235, 238, 233); border-radius: 15px; padding: 5px 10px; font-weight: 500; font-family: Poppins, sans-serif !important; }
+.issue-overview { height: 100%; padding: 10px 0px; }
+.issue-overview .issue-date { color: rgba(0, 0, 0, 0.5); }
+.issue-overview .issue-title { color: rgb(0, 0, 0); }
+.issue-overview .issue-image { width: 107% !important; }
+@media (max-width: 992px){.issue-overview .issue-image { width: 100% !important; }}
+.issue-overview .issue-col-right { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; flex-grow: 1; padding-left: 60px !important; }
+@media (max-width: 992px){.issue-overview .issue-col-right { padding-left: 0px !important; }}
+.issue-overview .button-group { margin-top: 15px; display: flex; flex-direction: row; justify-content: flex-start; gap: 20px; }
+@media (max-width: 992px){.issue-overview .issue-col-right { margin-left: 0px; margin-top: 15px; }
+.issue-overview .issue-date { font-size: 1.1em; }
+.issue-overview .issue-description { font-size: 1.2em; }
+.issue-overview .button-group { margin-top: 15px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }}
+@media (max-width: 992px){.issue-overview-col { margin-bottom: 0px !important; }}
+.search-bar { position: relative; width: 100%; height: auto; margin-top: 15px; margin-bottom: 15px; text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; padding-right: 8px; padding-left: 8px; }
+.search-bar .search-input .ant-input { font-size: 20px; }
+.search-bar svg { color: rgba(0, 0, 0, 0.45); font-size: 24px; }
+.search-bar .ant-input::after { content: ""; display: block; text-align: left; height: 75px; width: 115%; background-color: rgb(243, 207, 52); z-index: 1; }
+.search-bar .ant-input-search-button { display: none; }
+.article-list-item { padding: 20px 0px !important; margin: 20px 0px !important; border-bottom: 1px solid rgb(242, 242, 242) !important; }
+.ant-typography h1, .ant-typography h2, .ant-typography h3, .ant-typography h4, .ant-typography h5, .ant-typography h6, h1.ant-typography, h2.ant-typography, h3.ant-typography, h4.ant-typography, h5.ant-typography, h6.ant-typography, h1, h2, h3, h4, h5, h6 { font-family: "DM Serif Display", serif !important; }
+body, p, .ant-typography p, p.ant-typography, .ant-typography { font-family: "DM Sans", sans-serif !important; font-size: 15px; }
+.front-nav-link {
+  color: black; font-size: 16px; padding: 10px 15px; height: 40px; font-weight: 500; margin: 0px 5px; display: flex; align-items: center; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; text-transform: uppercase;
+  @media (max-width: 1350px) {
+  font-size: 15px; padding: 2px !important;
+}
+}
+.main-header {
+  @media (max-width: 1350px) {
+  padding-left: 10px !important; padding-right: 10px !important;
+}
+}
+.main-header img {
+  @media (max-width: 1350px) {
+  margin-right: 10px !important;
+}
+}
+.front-nav-link:hover { color: rgb(243, 207, 51); background: none; }
+@media screen and (max-width: 800px){.menuLink, .front-nav-link { font-size: 1.7em; margin-top: 10px; }}
+.main-header { overflow: visible; border-bottom: 2px solid rgb(229, 229, 229); background-color: rgb(255, 255, 255); position: fixed; top: 0px; z-index: 2; width: 100%; display: flex; align-items: center; justify-content: space-between; }
+.main-header img { width: 250px; margin-right: 40px; }
+.main-header .buttons-container { margin-top: 0px; margin-right: 20px; display: flex; flex-direction: column; align-items: end; justify-content: space-between; }
+.main-header .buttons-container .login-buttons { display: flex; flex-direction: row; align-items: center; gap: 10px; font-weight: 600; margin-right: 20px; }
+.main-header .buttons-container .login-buttons button { font-weight: 600; }
+.main-header .buttons-container .login-buttons .test-manuscript-btn { background: rgba(0, 0, 0, 0); border: 1px solid rgb(86, 85, 86); color: rgb(86, 85, 86); font-weight: 600; }
+.main-header .buttons-container .login-buttons .test-manuscript-btn:hover { background: rgb(86, 85, 86); color: rgb(255, 255, 255); border-color: rgb(86, 85, 86); }
+@media (max-width: 800px){.ant-drawer-content-wrapper .ant-drawer-header { padding: 16px 7.5px; }
+.ant-drawer-content-wrapper .ant-drawer-title { font-size: 1.3em; }
+.ant-drawer-content-wrapper .ant-drawer-close svg { width: 1.3em; height: 1.3em; }
+.ant-btn.mobile-class { font-size: 1.4em; padding: 10px 20px; height: 100%; max-width: 100%; }
+button { font-size: 1.3em; padding: 10px 20px; height: 100%; }}
+.logo { width: 175px !important; }
+@media screen and (max-width: 600px){.main-header { height: 85px !important; }
+.main-header .logo { width: 150px !important; }
+.main-header .mobile-burger-button { height: 55px !important; }}
+.banner { z-index: 1; position: absolute; width: 100vw; padding: 5px 25px; top: 110px; display: flex; flex-direction: column; justify-content: flex-end; background: rgb(234, 234, 234); }
+@media (max-width: 768px){.banner { flex-direction: column; max-height: 400px; top: 65px; }}
+.newsletter-section { margin-top: 100px; height: 250px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 30px 150px; background-color: rgb(240, 242, 245); z-index: 2; }
+@media (max-width: 768px){.newsletter-section { padding: 30px; }}
+.frontend-footer { z-index: 100; background-color: rgb(52, 52, 60); display: flex; flex-direction: column; justify-content: center; min-height: 350px; background-image: url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2728%27 height=%2749%27 viewBox=%270 0 28 49%27%3E%3Cg fill-rule=%27evenodd%27%3E%3Cg id=%27hexagons%27 fill=%27%23ffffff%27 fill-opacity=%270.025%27 fill-rule=%27nonzero%27%3E%3Cpath d=%27M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.9v12.7l10.99 6.34 11-6.35V17.9l-11-6.34L3 17.9zM0 15l12.98-7.5V0h-2v6.35L0 12.69v2.3zm0 18.5L12.98 41v8h-2v-6.85L0 35.81v-2.3zM15 0v7.5L27.99 15H28v-2.31h-.01L17 6.35V0h-2zm0 49v-8l12.99-7.5H28v2.31h-.01L17 42.15V49h-2z%27/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+.frontend-footer .content { display: flex; flex-direction: column; justify-content: center; width: 100%; margin: auto; height: 100%; position: relative; }
+.frontend-footer .header-wrapper { display: flex; flex-direction: row; justify-content: space-between; align-items: center; }
+.frontend-footer .header-wrapper .social-buttons { display: flex; margin-right: 10px; gap: 10px; }
+.frontend-footer .header-wrapper .social-buttons .social-button { display: flex; justify-content: center; align-items: center; width: 42px; height: 42px; border-radius: 50%; background-color: rgb(255, 255, 255); color: rgb(0, 0, 0); font-size: 16px; transition: transform 0.3s, background-color 0.3s; }
+.frontend-footer .header-wrapper .social-buttons .social-button:hover { background-color: rgb(243, 207, 51); transform: scale(1.1); }
+.frontend-footer .header-wrapper .social-buttons .social-button:nth-child(2):hover { background-color: rgb(243, 207, 51); }
+.frontend-footer .links-wrapper { display: flex; flex-direction: row-reverse; justify-content: space-between; align-items: flex-start; max-width: 100%; }
+.frontend-footer .contact-content a { color: rgb(255, 255, 255); }
+.frontend-footer .contact-content a:hover { color: rgb(182, 182, 182); }
+.frontend-footer .links { display: flex; flex-direction: column; flex-grow: 1; }
+.frontend-footer .links .ant-list-item { padding: 8px 0px; }
+.frontend-footer .ant-typography { color: rgb(255, 255, 255); font-size: 15px; }
+.frontend-footer .ant-typography a { font-size: 15px; }
+.frontend-footer .ant-typography a:hover { color: rgb(243, 207, 51); }
+@media (max-width: 576px){.frontend-footer .links-wrapper { flex-direction: column; }}
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-clear-icon { margin: 0px; color: rgba(52, 52, 60, 0.25); font-size: 12px; vertical-align: -1px; cursor: pointer; transition: color 0.3s; }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-clear-icon:hover { color: rgba(52, 52, 60, 0.45); }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-clear-icon:active { color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-input-affix-wrapper .ant-input-clear-icon-hidden { visibility: hidden; }
+h1:where(.css-1wtszwf).ant-typography, div:where(.css-1wtszwf).ant-typography-h1, div:where(.css-1wtszwf).ant-typography-h1 > textarea, :where(.css-1wtszwf).ant-typography h1 { margin-bottom: 0.5em; color: rgb(52, 52, 60); font-weight: 600; font-size: 38px; line-height: 1.21053; }
+:where(.css-1wtszwf)[class^="ant-select"], :where(.css-1wtszwf)[class*=" ant-select"] { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-select"]::before, :where(.css-1wtszwf)[class*=" ant-select"]::before, :where(.css-1wtszwf)[class^="ant-select"]::after, :where(.css-1wtszwf)[class*=" ant-select"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-select"] [class^="ant-select"], :where(.css-1wtszwf)[class*=" ant-select"] [class^="ant-select"], :where(.css-1wtszwf)[class^="ant-select"] [class*=" ant-select"], :where(.css-1wtszwf)[class*=" ant-select"] [class*=" ant-select"] { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-select"] [class^="ant-select"]::before, :where(.css-1wtszwf)[class*=" ant-select"] [class^="ant-select"]::before, :where(.css-1wtszwf)[class^="ant-select"] [class*=" ant-select"]::before, :where(.css-1wtszwf)[class*=" ant-select"] [class*=" ant-select"]::before, :where(.css-1wtszwf)[class^="ant-select"] [class^="ant-select"]::after, :where(.css-1wtszwf)[class*=" ant-select"] [class^="ant-select"]::after, :where(.css-1wtszwf)[class^="ant-select"] [class*=" ant-select"]::after, :where(.css-1wtszwf)[class*=" ant-select"] [class*=" ant-select"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-select { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; position: relative; display: inline-block; cursor: pointer; }
+:where(.css-1wtszwf).ant-select:not(.ant-select-customize-input) .ant-select-selector { position: relative; transition: 0.2s cubic-bezier(0.645, 0.045, 0.355, 1); }
+:where(.css-1wtszwf).ant-select:not(.ant-select-customize-input) .ant-select-selector input { cursor: pointer; }
+:where(.css-1wtszwf).ant-select:not(.ant-select-customize-input) .ant-select-selector .ant-select-selection-search-input { margin: 0px; padding: 0px; background: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; outline: none; appearance: none; font-family: inherit; }
+:where(.css-1wtszwf).ant-select:not(.ant-select-customize-input) .ant-select-selector .ant-select-selection-search-input::-webkit-search-cancel-button { display: none; appearance: none; }
+:where(.css-1wtszwf).ant-select .ant-select-selection-item { flex: 1 1 0%; font-weight: normal; position: relative; user-select: none; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow { display: flex; align-items: center; color: rgba(52, 52, 60, 0.25); font-style: normal; line-height: 1; text-align: center; text-transform: none; vertical-align: -0.125em; text-rendering: optimizelegibility; -webkit-font-smoothing: antialiased; position: absolute; top: 50%; inset-inline: auto 11px; height: 12px; margin-top: -6px; font-size: 12px; pointer-events: none; transition: opacity 0.3s; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow > * { line-height: 1; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow svg { display: inline-block; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow .anticon { vertical-align: top; transition: transform 0.3s; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow .anticon > svg { vertical-align: top; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow .anticon:not(.ant-select-suffix) { pointer-events: auto; }
+:where(.css-1wtszwf).ant-select .ant-select-arrow > :not(:last-child) { margin-inline-end: 8px; }
+:where(.css-1wtszwf).ant-select:hover .ant-select-arrow:not(:last-child) { opacity: 0; }
+:where(.css-1wtszwf).ant-select-single { font-size: 14px; height: 40px; }
+:where(.css-1wtszwf).ant-select-single .ant-select-selector { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: inherit; display: flex; border-radius: 2px; }
+:where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-search { position: absolute; top: 0px; inset-inline: 11px; bottom: 0px; }
+:where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-search-input { width: 100%; appearance: textfield; }
+:where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-item, :where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-placeholder { padding: 0px; line-height: 38px; transition: 0.3s, visibility; align-self: center; }
+:where(.css-1wtszwf).ant-select-single .ant-select-selector::after, :where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-item:empty::after, :where(.css-1wtszwf).ant-select-single .ant-select-selector .ant-select-selection-placeholder:empty::after { display: inline-block; width: 0px; visibility: hidden; content: " "; }
+:where(.css-1wtszwf).ant-select-single.ant-select-show-arrow .ant-select-selection-item, :where(.css-1wtszwf).ant-select-single.ant-select-show-arrow .ant-select-selection-placeholder { padding-inline-end: 18px; }
+:where(.css-1wtszwf).ant-select-single:not(.ant-select-customize-input) .ant-select-selector { width: 100%; height: 100%; padding: 0px 11px; }
+:where(.css-1wtszwf).ant-select-single:not(.ant-select-customize-input) .ant-select-selector .ant-select-selection-search-input { height: 38px; }
+:where(.css-1wtszwf).ant-select-single:not(.ant-select-customize-input) .ant-select-selector::after { line-height: 38px; }
+:where(.css-1wtszwf).ant-select-outlined:not(.ant-select-customize-input) .ant-select-selector { border: 1px solid rgb(167, 158, 158); background: rgb(255, 255, 255); }
+:where(.css-1wtszwf).ant-select-outlined:not(.ant-select-disabled):not(.ant-select-customize-input):not(.ant-pagination-size-changer):hover .ant-select-selector { border-color: rgb(255, 231, 94); }
+@keyframes css-1wtszwf-antSlideUpIn { 
+  0% { transform: scaleY(0.8); transform-origin: 0% 0%; opacity: 0; }
+  100% { transform: scaleY(1); transform-origin: 0% 0%; opacity: 1; }
+}
+@keyframes css-1wtszwf-antSlideDownIn { 
+  0% { transform: scaleY(0.8); transform-origin: 100% 100%; opacity: 0; }
+  100% { transform: scaleY(1); transform-origin: 100% 100%; opacity: 1; }
+}
+@keyframes css-1wtszwf-antSlideUpOut { 
+  0% { transform: scaleY(1); transform-origin: 0% 0%; opacity: 1; }
+  100% { transform: scaleY(0.8); transform-origin: 0% 0%; opacity: 0; }
+}
+@keyframes css-1wtszwf-antSlideDownOut { 
+  0% { transform: scaleY(1); transform-origin: 100% 100%; opacity: 1; }
+  100% { transform: scaleY(0.8); transform-origin: 100% 100%; opacity: 0; }
+}
+@keyframes css-1wtszwf-antMoveUpIn { 
+  0% { transform: translate3d(0px, -100%, 0px); transform-origin: 0px 0px; opacity: 0; }
+  100% { transform: translate3d(0px, 0px, 0px); transform-origin: 0px 0px; opacity: 1; }
+}
+@keyframes css-1wtszwf-antMoveUpOut { 
+  0% { transform: translate3d(0px, 0px, 0px); transform-origin: 0px 0px; opacity: 1; }
+  100% { transform: translate3d(0px, -100%, 0px); transform-origin: 0px 0px; opacity: 0; }
+}
+@keyframes css-1wtszwf-antMoveDownIn { 
+  0% { transform: translate3d(0px, 100%, 0px); transform-origin: 0px 0px; opacity: 0; }
+  100% { transform: translate3d(0px, 0px, 0px); transform-origin: 0px 0px; opacity: 1; }
+}
+@keyframes css-1wtszwf-antMoveDownOut { 
+  0% { transform: translate3d(0px, 0px, 0px); transform-origin: 0px 0px; opacity: 1; }
+  100% { transform: translate3d(0px, 100%, 0px); transform-origin: 0px 0px; opacity: 0; }
+}
+:where(.css-1wtszwf).ant-empty { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-empty::before, :where(.css-1wtszwf).ant-empty::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-empty [class^="ant-empty"], :where(.css-1wtszwf).ant-empty [class*=" ant-empty"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-empty [class^="ant-empty"]::before, :where(.css-1wtszwf).ant-empty [class*=" ant-empty"]::before, :where(.css-1wtszwf).ant-empty [class^="ant-empty"]::after, :where(.css-1wtszwf).ant-empty [class*=" ant-empty"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-empty { margin-inline: 8px; font-size: 14px; line-height: 1.57143; text-align: center; }
+:where(.css-1wtszwf).ant-empty .ant-empty-image { height: 125px; margin-bottom: 8px; opacity: 1; }
+:where(.css-1wtszwf).ant-empty .ant-empty-image svg { max-width: 100%; height: 100%; margin: auto; }
+:where(.css-1wtszwf).ant-empty .ant-empty-description { color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-empty-normal { margin-block: 32px; color: rgba(52, 52, 60, 0.25); }
+:where(.css-1wtszwf).ant-empty-normal .ant-empty-description { color: rgba(52, 52, 60, 0.25); }
+:where(.css-1wtszwf).ant-empty-normal .ant-empty-image { height: 50px; }
+:where(.css-1wtszwf).ant-list .ant-list-empty-text { padding: 16px; color: rgba(52, 52, 60, 0.25); font-size: 14px; text-align: center; }
+:where(.css-1wtszwf)[class^="ant-tabs"], :where(.css-1wtszwf)[class*=" ant-tabs"] { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-tabs"]::before, :where(.css-1wtszwf)[class*=" ant-tabs"]::before, :where(.css-1wtszwf)[class^="ant-tabs"]::after, :where(.css-1wtszwf)[class*=" ant-tabs"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-tabs"] [class^="ant-tabs"], :where(.css-1wtszwf)[class*=" ant-tabs"] [class^="ant-tabs"], :where(.css-1wtszwf)[class^="ant-tabs"] [class*=" ant-tabs"], :where(.css-1wtszwf)[class*=" ant-tabs"] [class*=" ant-tabs"] { box-sizing: border-box; }
+:where(.css-1wtszwf)[class^="ant-tabs"] [class^="ant-tabs"]::before, :where(.css-1wtszwf)[class*=" ant-tabs"] [class^="ant-tabs"]::before, :where(.css-1wtszwf)[class^="ant-tabs"] [class*=" ant-tabs"]::before, :where(.css-1wtszwf)[class*=" ant-tabs"] [class*=" ant-tabs"]::before, :where(.css-1wtszwf)[class^="ant-tabs"] [class^="ant-tabs"]::after, :where(.css-1wtszwf)[class*=" ant-tabs"] [class^="ant-tabs"]::after, :where(.css-1wtszwf)[class^="ant-tabs"] [class*=" ant-tabs"]::after, :where(.css-1wtszwf)[class*=" ant-tabs"] [class*=" ant-tabs"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-tabs-top, :where(.css-1wtszwf).ant-tabs-bottom { flex-direction: column; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav { margin: 0px 0px 16px; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav::before, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav::before, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav::before, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav::before { position: absolute; right: 0px; left: 0px; border-bottom: 1px solid rgb(240, 240, 240); content: ""; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-ink-bar, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-ink-bar, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-ink-bar { height: 2px; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar-animated, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-ink-bar-animated, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-ink-bar-animated, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-ink-bar-animated { transition: width 0.3s, left 0.3s, right 0.3s; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-nav-wrap::after { top: 0px; bottom: 0px; width: 40px; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-nav-wrap::before { left: 0px; box-shadow: rgba(0, 0, 0, 0.08) 10px 0px 8px -8px inset; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-bottom > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs-bottom > div > .ant-tabs-nav .ant-tabs-nav-wrap::after { right: 0px; box-shadow: rgba(0, 0, 0, 0.08) -10px 0px 8px -8px inset; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav::before, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav::before { bottom: 0px; }
+:where(.css-1wtszwf).ant-tabs-top > .ant-tabs-nav .ant-tabs-ink-bar, :where(.css-1wtszwf).ant-tabs-top > div > .ant-tabs-nav .ant-tabs-ink-bar { bottom: 0px; }
+:where(.css-1wtszwf).ant-tabs { box-sizing: border-box; margin: 0px; padding: 0px; color: rgb(86, 85, 86); font-size: 14px; line-height: 1.57143; list-style: none; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; display: flex; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav { position: relative; display: flex; flex: 0 0 auto; align-items: center; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-wrap, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-wrap { position: relative; display: flex; flex: 1 1 auto; align-self: stretch; overflow: hidden; white-space: nowrap; transform: translate(0px); }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-wrap::before, :where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-wrap::after, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-wrap::after { position: absolute; z-index: 1; opacity: 0; transition: opacity 0.3s; content: ""; pointer-events: none; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-list, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-list { position: relative; display: flex; transition: opacity 0.3s; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-operations, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-operations { display: flex; align-self: stretch; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-operations-hidden, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-operations-hidden { position: absolute; visibility: hidden; pointer-events: none; }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-more, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-more { position: relative; padding: 13px 16px; background: transparent; border: 0px; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-tabs > .ant-tabs-nav .ant-tabs-nav-more::after, :where(.css-1wtszwf).ant-tabs > div > .ant-tabs-nav .ant-tabs-nav-more::after { position: absolute; right: 0px; bottom: 0px; left: 0px; height: 6.25px; transform: translateY(100%); content: ""; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-ink-bar { position: absolute; background: rgb(243, 207, 51); pointer-events: none; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab { position: relative; -webkit-tap-highlight-color: transparent; display: inline-flex; align-items: center; padding: 12px 0px; font-size: 14px; background: transparent; border: 0px; outline: none; cursor: pointer; color: rgb(86, 85, 86); }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab-btn:focus:not(:focus-visible), :where(.css-1wtszwf).ant-tabs .ant-tabs-tab-remove:focus:not(:focus-visible), :where(.css-1wtszwf).ant-tabs .ant-tabs-tab-btn:active, :where(.css-1wtszwf).ant-tabs .ant-tabs-tab-remove:active { color: rgb(204, 167, 33); }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab-btn { outline: none; transition: 0.3s; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab:hover { color: rgb(255, 231, 94); }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn { color: rgb(243, 207, 51); text-shadow: currentcolor 0px 0px 0.25px; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tab + .ant-tabs-tab { margin: 0px 0px 0px 32px; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-content { position: relative; width: 100%; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-content-holder { flex: 1 1 auto; min-width: 0px; min-height: 0px; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tabpane { outline: none; }
+:where(.css-1wtszwf).ant-tabs .ant-tabs-tabpane-hidden { display: none; }
+:where(.css-1wtszwf).ant-col-xs-order-2 { order: 2; }
+@media (min-width: 768px){:where(.css-1wtszwf).ant-col-md-24 { --ant-display: block; display: var(--ant-display); flex: 0 0 100%; max-width: 100%; }
+:where(.css-1wtszwf).ant-col-md-17 { --ant-display: block; display: var(--ant-display); flex: 0 0 70.8333%; max-width: 70.8333%; }
+:where(.css-1wtszwf).ant-col-md-8 { --ant-display: block; display: var(--ant-display); flex: 0 0 33.3333%; max-width: 33.3333%; }
+:where(.css-1wtszwf).ant-col-md-order-1 { order: 1; }}
+@media (min-width: 992px){:where(.css-1wtszwf).ant-col-lg-13 { --ant-display: block; display: var(--ant-display); flex: 0 0 54.1667%; max-width: 54.1667%; }
+:where(.css-1wtszwf).ant-col-lg-7 { --ant-display: block; display: var(--ant-display); flex: 0 0 29.1667%; max-width: 29.1667%; }}
+:where(h1) { font-size: 2em; margin: 0.67em 0px; }
+:where([type="search" i]) { appearance: textfield; outline-offset: -2px; }
+:where([aria-controls]) { cursor: pointer; }
+input[type="search"] { appearance: none !important; }
+[type="search"] { outline-offset: -2px; appearance: none; }
+[type="search"]::-webkit-search-cancel-button, [type="search"]::-webkit-search-decoration { appearance: none; }
+.search-content { display: flex; flex-direction: column; align-items: center; justify-content: center; max-width: 1400px; margin: 0px auto; background-color: rgb(255, 255, 255); }
+.search-content .ant-row { width: 100%; padding: 0px 10px; }
+.search-content .ant-typography { margin-bottom: 0px; margin-top: 0px !important; }
+.search-content h2.ant-typography { margin-bottom: 10px; }
+@media (max-width: 992px){.issue-overview .ant-btn { font-size: 1.1em; padding: 10px 15px; height: 100%; }
+.issue-overview .issue-col-right { margin-left: 0px; margin-top: 15px; }
+.issue-overview .issue-date { font-size: 1.1em; }
+.issue-overview .issue-description { font-size: 1.2em; }
+.issue-overview .button-group { margin-top: 15px; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }}
+.search-bar .search-input .ant-input-clear-icon { font-size: 20px; }
+.search-content { max-width: 1400px; position: relative; margin-bottom: 100px; margin-top: 50px; width: 100%; }
+.search-content .search-value-text { margin-bottom: 10px; color: rgb(243, 207, 51); }
+.search-content input { height: 52px; font-size: 20px !important; padding: 0px 15px !important; }
+.search-content .ant-col-md-17 { width: 100% !important; flex: 0 0 100% !important; max-width: 100% !important; }
+.search-content .ant-tabs-tab { font-size: 16px; }
+.search-content .ant-tabs-nav { margin-bottom: 40px !important; }
+@media (max-width: 767px){.search-content .ant-tabs-nav { padding: 0px 10px !important; }}
+.search-content .search-articles-controls { display: flex; justify-content: flex-start; align-items: flex-end; gap: 16px; margin-bottom: 24px; }
+@media (max-width: 767px){.search-content .search-articles-controls { flex-direction: column; align-items: stretch; padding: 0px 10px; }}
+.search-content .search-articles-controls .search-articles-control { display: flex; flex-direction: column; gap: 6px; }
+.search-content .search-articles-controls .search-articles-control label { font-size: 14px; color: rgb(143, 143, 143); }
+.search-content .search-articles-controls .search-articles-control .ant-select { width: 220px; }
+@media (max-width: 767px){.search-content .search-articles-controls .search-articles-control .ant-select { width: 100%; }}
+.search-content .search-articles-controls .search-articles-control .ant-select-selection-search-input { height: 100% !important; font-size: 14px !important; padding: 0px !important; }
+.search-content .search-articles-controls .search-articles-control--sort .ant-select { width: 260px; }
+@media (max-width: 767px){.search-content .search-articles-controls .search-articles-control--sort .ant-select { width: 100%; }}
+.search-page-wrapper { z-index: 1; position: absolute; width: 100vw; padding: 5px 25px; top: 110px; display: flex; flex-direction: column; justify-content: flex-end; background: rgb(234, 234, 234); }
+@media (max-width: 600px){.search-page-wrapper { top: 85px; }}
+.search-page-wrapper .search-bar .search-input .ant-input { height: 32px; }
+.search-page-wrapper .search-bar { position: relative; width: 100%; height: auto; margin-top: 15px; margin-bottom: 15px; text-align: center; display: flex; flex-direction: column; justify-content: start; align-items: start; padding-right: 8px; padding-left: 8px; }
+.front-nav-link.active { color: black; background: none; }
+.ant-tabs-ink-bar.ant-tabs-ink-bar-animated { left: 0px; }
+:where(.css-1wtszwf).ant-divider [class^="ant-divider"], :where(.css-1wtszwf).ant-divider [class*=" ant-divider"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-divider [class^="ant-divider"]::before, :where(.css-1wtszwf).ant-divider [class*=" ant-divider"]::before, :where(.css-1wtszwf).ant-divider [class^="ant-divider"]::after, :where(.css-1wtszwf).ant-divider [class*=" ant-divider"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-divider-vertical { position: relative; top: -0.06em; display: inline-block; height: 0.9em; margin-inline: 8px; margin-block: 0px; vertical-align: middle; border-top: 0px; border-inline-start: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text { display: flex; align-items: center; margin: 16px 0px; color: rgb(52, 52, 60); font-weight: 500; font-size: 16px; white-space: nowrap; text-align: center; border-block-start: 0px rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text::before, :where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text::after { position: relative; width: 50%; border-block-width: 1px 0px; border-block-start-style: solid; border-block-start-color: inherit; border-block-end-style: initial; border-block-end-color: initial; transform: translateY(50%); content: ""; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-left::before { width: calc(5%); }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-left::after { width: calc(95%); }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-right::before { width: calc(95%); }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-right::after { width: calc(5%); }
+:where(.css-1wtszwf).ant-divider .ant-divider-inner-text { display: inline-block; padding-block: 0px; padding-inline: 1em; }
+:where(.css-1wtszwf).ant-divider-dashed { background: none; border-color: rgba(5, 5, 5, 0.06); border-style: dashed; border-width: 1px 0px 0px; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text.ant-divider-dashed::before, :where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text.ant-divider-dashed::after { border-style: dashed none none; }
+:where(.css-1wtszwf).ant-divider-vertical.ant-divider-dashed { border-inline-width: 1px 0px; border-inline-end-style: initial; border-inline-end-color: initial; border-block: 0px initial initial; }
+:where(.css-1wtszwf).ant-divider-plain.ant-divider-with-text { color: rgb(86, 85, 86); font-weight: normal; font-size: 14px; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-left.ant-divider-no-default-orientation-margin-left::before { width: 0px; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-left.ant-divider-no-default-orientation-margin-left::after { width: 100%; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-left.ant-divider-no-default-orientation-margin-left .ant-divider-inner-text { padding-inline-start: 0px; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-right.ant-divider-no-default-orientation-margin-right::before { width: 100%; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-right.ant-divider-no-default-orientation-margin-right::after { width: 0px; }
+:where(.css-1wtszwf).ant-divider-horizontal.ant-divider-with-text-right.ant-divider-no-default-orientation-margin-right .ant-divider-inner-text { padding-inline-end: 0px; }
+:where(.css-1wtszwf).ant-drawer { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"; font-size: 14px; box-sizing: border-box; }
+:where(.css-1wtszwf).ant-drawer::before, :where(.css-1wtszwf).ant-drawer::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-drawer [class^="ant-drawer"], :where(.css-1wtszwf).ant-drawer [class*=" ant-drawer"] { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-drawer [class^="ant-drawer"]::before, :where(.css-1wtszwf).ant-drawer [class*=" ant-drawer"]::before, :where(.css-1wtszwf).ant-drawer [class^="ant-drawer"]::after, :where(.css-1wtszwf).ant-drawer [class*=" ant-drawer"]::after { box-sizing: border-box; }
+:where(.css-1wtszwf).ant-drawer { position: fixed; inset: 0px; z-index: 1000; pointer-events: none; }
+:where(.css-1wtszwf).ant-drawer-pure { position: relative; background: rgb(255, 255, 255); display: flex; flex-direction: column; }
+:where(.css-1wtszwf).ant-drawer-pure.ant-drawer-left { box-shadow: rgba(0, 0, 0, 0.08) 6px 0px 16px 0px, rgba(0, 0, 0, 0.12) 3px 0px 6px -4px, rgba(0, 0, 0, 0.05) 9px 0px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-pure.ant-drawer-right { box-shadow: rgba(0, 0, 0, 0.08) -6px 0px 16px 0px, rgba(0, 0, 0, 0.12) -3px 0px 6px -4px, rgba(0, 0, 0, 0.05) -9px 0px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-pure.ant-drawer-top { box-shadow: rgba(0, 0, 0, 0.08) 0px 6px 16px 0px, rgba(0, 0, 0, 0.12) 0px 3px 6px -4px, rgba(0, 0, 0, 0.05) 0px 9px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-pure.ant-drawer-bottom { box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 16px 0px, rgba(0, 0, 0, 0.12) 0px -3px 6px -4px, rgba(0, 0, 0, 0.05) 0px -9px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-inline { position: absolute; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask { position: absolute; inset: 0px; z-index: 1000; background: rgba(0, 0, 0, 0.45); pointer-events: auto; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-content-wrapper { position: absolute; z-index: 1000; max-width: 100vw; transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-content-wrapper-hidden { display: none; }
+:where(.css-1wtszwf).ant-drawer-left > .ant-drawer-content-wrapper { top: 0px; bottom: 0px; left: 0px; box-shadow: rgba(0, 0, 0, 0.08) 6px 0px 16px 0px, rgba(0, 0, 0, 0.12) 3px 0px 6px -4px, rgba(0, 0, 0, 0.05) 9px 0px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-right > .ant-drawer-content-wrapper { top: 0px; right: 0px; bottom: 0px; box-shadow: rgba(0, 0, 0, 0.08) -6px 0px 16px 0px, rgba(0, 0, 0, 0.12) -3px 0px 6px -4px, rgba(0, 0, 0, 0.05) -9px 0px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-top > .ant-drawer-content-wrapper { top: 0px; inset-inline: 0px; box-shadow: rgba(0, 0, 0, 0.08) 0px 6px 16px 0px, rgba(0, 0, 0, 0.12) 0px 3px 6px -4px, rgba(0, 0, 0, 0.05) 0px 9px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer-bottom > .ant-drawer-content-wrapper { bottom: 0px; inset-inline: 0px; box-shadow: rgba(0, 0, 0, 0.08) 0px -6px 16px 0px, rgba(0, 0, 0, 0.12) 0px -3px 6px -4px, rgba(0, 0, 0, 0.05) 0px -9px 28px 8px; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-content { display: flex; flex-direction: column; width: 100%; height: 100%; overflow: auto; background: rgb(255, 255, 255); pointer-events: auto; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-header { display: flex; flex: 0 1 0%; align-items: center; padding: 16px 24px; font-size: 16px; line-height: 1.5; border-bottom: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-header-title { display: flex; flex: 1 1 0%; align-items: center; min-width: 0px; min-height: 0px; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-extra { flex: 0 0 auto; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-close { display: inline-block; margin-inline-end: 12px; color: rgba(52, 52, 60, 0.45); font-weight: 600; font-size: 16px; font-style: normal; line-height: 1; text-align: center; text-transform: none; text-decoration: none; background: transparent; border: 0px; outline: 0px; cursor: pointer; transition: color 0.2s; text-rendering: auto; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-close:focus, :where(.css-1wtszwf).ant-drawer .ant-drawer-close:hover { color: rgb(86, 85, 86); text-decoration: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-title { flex: 1 1 0%; margin: 0px; color: rgb(86, 85, 86); font-weight: 600; font-size: 16px; line-height: 1.5; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-body { flex: 1 1 0%; min-width: 0px; min-height: 0px; padding: 24px; overflow: auto; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-footer { flex-shrink: 0; padding: 8px 16px; border-top: 1px solid rgba(5, 5, 5, 0.06); }
+:where(.css-1wtszwf).ant-drawer-rtl { direction: rtl; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-enter-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-appear-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-leave-start { transition: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-appear-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-leave-active { transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-appear { opacity: 0; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-appear-active { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-leave { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-mask-motion-leave-active { opacity: 0; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave-start { transition: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave-active { transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear-active { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave-active { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear { transform: translateX(-100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-appear-active { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-left-leave-active { transform: translateX(-100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave-start { transition: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave-active { transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear-active { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave-active { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear { transform: translateX(100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-appear-active { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-right-leave-active { transform: translateX(100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave-start { transition: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave-active { transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear-active { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave-active { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear { transform: translateY(-100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-appear-active { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-top-leave-active { transform: translateY(-100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear-start, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave-start { transition: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave-active { transition: 0.3s; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear-active { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave { opacity: 1; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave-active { opacity: 0.7; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear { transform: translateY(100%); }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-enter-active, :where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-appear-active { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave { transform: none; }
+:where(.css-1wtszwf).ant-drawer .ant-drawer-panel-motion-bottom-leave-active { transform: translateY(100%); }
+.header .ant-divider.header-divider { margin: 10px 0px; border-top: 2px solid rgb(240, 240, 240); }
+.main-content .ant-divider { margin: 40px 0px; }
+.homepage-latest .ant-divider { margin-top: 40px; }
+.ant-drawer-content-wrapper .language-switch { display: flex; margin-left: 6px; }
+@media (max-width: 800px){.ant-drawer-content-wrapper .ant-drawer-header { padding: 16px 7.5px; }}
+@media (max-width: 800px){.ant-drawer-content-wrapper .ant-drawer-title { font-size: 1.3em; }}
+@media (max-width: 800px){.ant-drawer-content-wrapper .ant-drawer-close svg { width: 1.3em; height: 1.3em; }}
+@media (max-width: 800px){.main-header .ant-drawer-title { font-size: 1.5em; }}
+@media (max-width: 800px){.ant-btn.mobile-class { font-size: 1.4em; padding: 10px 20px; height: 100%; max-width: 100%; }}

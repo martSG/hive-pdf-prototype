@@ -1,0 +1,30 @@
+/* Prototype shell: replaces behaviour that the live site does with JavaScript
+   (responsive header switch, mobile drawer) and adds the "Prototype" label.
+   Not part of the component to integrate. */
+.proto-mobile-header { display: none !important; }
+@media (max-width: 959px) {
+  .proto-desktop-header { display: none !important; }
+  .proto-mobile-header { display: flex !important; }
+  .site-layout-background { padding: 0 !important; min-height: 450px !important; }
+}
+#proto-drawer[hidden] { display: none !important; }
+#proto-drawer .ant-drawer-content-wrapper { max-width: 100vw; }
+.ant-tabs-tab-btn[data-href] { cursor: pointer; }
+
+.proto-badge {
+  position: fixed;
+  left: 12px;
+  bottom: 12px;
+  z-index: 1500;
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: rgba(52, 52, 60, 0.72);
+  color: #fff !important;
+  font: 600 11px/1.4 "DM Sans", sans-serif;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  opacity: .85;
+}
+.proto-badge { pointer-events: none; }
+.proto-inner-link { cursor: pointer; }
