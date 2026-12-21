@@ -302,3 +302,137 @@ html.hpv-locked, html.hpv-locked body { overflow: hidden !important; }
   .hpv-overlay, .hpv-progress-bar { transition: none; }
   .hpv-spinner { animation-duration: 2s; }
 }
+
+/* ==========================================================================
+   Inline reader (replaces the issue cover image)
+   ========================================================================== */
+.hpv-inline {
+  width: 100%;
+  font-family: "DM Sans", sans-serif;
+  background: var(--hpv-light);
+  border: 1px solid var(--hpv-border);
+  user-select: none;
+}
+.hpv-inline-stage {
+  --hpv-ratio: 595 / 842;
+  position: relative;
+  padding: 16px 16px 12px;
+  outline: none;
+}
+.hpv-inline-stage:focus-visible { box-shadow: inset 0 0 0 2px var(--hpv-yellow-active); }
+.hpv-inline-sheet {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--hpv-ratio);
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.hpv-inline-poster {
+  position: absolute; left: 0; right: 0; top: 12%;
+  width: 100%; height: auto; opacity: .9;
+}
+.hpv-inline-canvas { display: block; width: 100%; height: 100%; }
+.hpv-enter-next { animation: hpv-in-next .22s ease-out; }
+.hpv-enter-prev { animation: hpv-in-prev .22s ease-out; }
+@keyframes hpv-in-next { from { opacity: .3; transform: translateX(14px); } to { opacity: 1; transform: none; } }
+@keyframes hpv-in-prev { from { opacity: .3; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+
+.hpv-inline-loading {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  pointer-events: none;
+}
+.hpv-inline-loading[hidden] { display: none; }
+.hpv-inline-error { background: #fff; padding: 8px 12px; font-size: 13px; color: var(--hpv-grey); }
+
+.hpv-inline-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px; height: 56px;
+  display: flex; align-items: center; justify-content: center;
+  border: 0; border-radius: 2px;
+  background: rgba(52, 52, 60, 0.55);
+  color: #fff;
+  cursor: pointer;
+  opacity: .85;
+  transition: background .2s, opacity .2s;
+}
+.hpv-inline-nav svg { width: 22px; height: 22px; }
+.hpv-inline-prev { left: 4px; }
+.hpv-inline-next { right: 4px; }
+.hpv-inline-nav:hover:not(:disabled) { background: var(--hpv-yellow); color: var(--hpv-ink); opacity: 1; }
+.hpv-inline-nav:disabled { opacity: 0; pointer-events: none; }
+.hpv-inline-nav:focus-visible { outline: 2px solid var(--hpv-yellow-active); outline-offset: 2px; }
+
+.hpv-inline-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px 10px 16px;
+}
+.hpv-inline-count {
+  min-width: 52px;
+  font-size: 13px;
+  color: var(--hpv-grey);
+  white-space: nowrap;
+}
+.hpv-inline-range {
+  --hpv-fill: 0%;
+  flex: 1;
+  min-width: 40px;
+  height: 4px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: linear-gradient(to right, var(--hpv-yellow) var(--hpv-fill), #cfcfcf var(--hpv-fill));
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+.hpv-inline-range::-webkit-slider-thumb {
+  -webkit-appearance: none; appearance: none;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #fff; border: 2px solid var(--hpv-yellow-active);
+}
+.hpv-inline-range::-moz-range-thumb {
+  width: 12px; height: 12px; border-radius: 50%;
+  background: #fff; border: 2px solid var(--hpv-yellow-active);
+}
+.hpv-inline-range:focus-visible { box-shadow: 0 0 0 2px var(--hpv-yellow-active); }
+.hpv-inline-tool {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px;
+  border: 0; background: transparent;
+  color: var(--hpv-grey);
+  cursor: pointer;
+  border-radius: 2px;
+}
+.hpv-inline-tool svg { width: 18px; height: 18px; }
+.hpv-inline-tool:hover { color: var(--hpv-ink); background: #fff; }
+.hpv-inline-tool:focus-visible { outline: 2px solid var(--hpv-yellow-active); }
+
+/* Within the existing issue layout: take the same space as the cover image did
+   (.issue-image is width: 107%). The page container used to be stretched by the
+   cover image's intrinsic width, so keep the content row full width explicitly. */
+.issue-main-content > .ant-row { width: 100%; }
+.issue-overview .issue-col-left .hpv-inline { width: 107%; }
+@media (max-width: 992px) {
+  .issue-overview .issue-col-left .hpv-inline { width: 100%; max-width: 520px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hpv-enter-next, .hpv-enter-prev { animation: none; }
+}
+
+/* Guard against host-page rules (inputs/svg) */
+.hpv-inline svg, .hpv-overlay svg { flex: none; min-width: 16px; }
+.hpv-inline-nav svg { width: 22px !important; height: 22px !important; }
+.hpv-inline-tool svg { width: 18px !important; height: 18px !important; }
+.hpv-inline .hpv-inline-range {
+  height: 4px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  box-shadow: none;
+}
