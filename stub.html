@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Not part of the prototype | The Hive · Prototype</title>
+<link rel="icon" href="assets/img/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap">
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: 'DM Sans', sans-serif; color: #333; background: #f5f5f5; }
+  .stub { background: #fff; max-width: 520px; margin: 24px; padding: 40px 36px; text-align: center;
+          border-top: 4px solid #f6d55c; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+  .stub img { height: 56px; margin-bottom: 24px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+           background: #555; color: #fff; border-radius: 10px; padding: 3px 10px; margin-bottom: 16px; }
+  h1 { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 28px; margin: 0 0 12px; color: #000; }
+  p { font-size: 16px; line-height: 1.5; margin: 0 0 28px; color: #555; }
+  .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn { font: inherit; font-size: 15px; padding: 10px 20px; border: 1px solid #333; background: #fff; color: #333;
+         text-decoration: none; cursor: pointer; }
+  .btn.primary { background: #f6d55c; border-color: #f6d55c; font-weight: 700; color: #000; }
+  .btn:hover, .btn:focus-visible { border-color: #c9a400; color: #000; }
+</style>
+</head>
+<body>
+<main class="stub">
+  <img src="assets/img/logo-primary.svg" alt="The Hive - Musculoskeletal Journal">
+  <div><span class="badge">Prototype</span></div>
+  <h1>This page isn't part of the prototype</h1>
+  <p>The prototype shows only the Issues list and the Volume 2 - 2026, Issue 1 page with the new PDF reader. Other links lead here so that nobody opens the live site by mistake.</p>
+  <div class="actions">
+    <a class="btn primary" href="index.html">Go to Issues</a>
+    <a class="btn" href="issue.html">Open Volume 2 - 2026, Issue 1</a>
+    <button class="btn" type="button" onclick="history.length > 1 ? history.back() : (location.href = 'index.html')">Back</button>
+  </div>
+</main>
+</body>
+</html>

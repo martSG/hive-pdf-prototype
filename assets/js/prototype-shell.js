@@ -23,3 +23,14 @@
   document.addEventListener('click', go, true);
   document.addEventListener('keydown', go, true);
 })();
+/* Safety net: any link or redirect that would leave the prototype opens stub.html instead. */
+(function () {
+  function isExternal(url) {
+    try { var u = new URL(url, location.href); return u.origin !== location.origin; } catch (e) { return false; }
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href]');
+    if (!a || a.hasAttribute('download')) return;
+    if (isExternal(a.getAttribute('href'))) { e.preventDefault(); location.href = 'stub.html'; }
+  }, true);
+})();
