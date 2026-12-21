@@ -11,7 +11,7 @@ PDF.js needs the pages to be served over http(s), so opening the files with `fil
 | `issue.html` | Copy of the live issue page (`/issues/6936a2fee80c8a209e4dfdb0/detail`) | The same inline PDF reader replaces the cover image on the left |
 
 Navigation between the two pages: **Issues** in the header/drawer → `index.html`; **Read more** on the demo card and the
-"Volume 2 - 2026, Issue 1" link on each article → `issue.html`. All other links go to the live site. Nothing is written to it.
+"Volume 2 - 2026, Issue 1" link on each article → `issue.html`. All other links (header, footer, other issues, articles, social and mail links) open `stub.html`, a "not part of the prototype" page, so nobody lands on the live site by mistake. `assets/js/prototype-shell.js` also catches any remaining off-site link.
 
 ## New component (what to integrate)
 
