@@ -39,16 +39,31 @@ function loadPdfJs() {
   return pdfjsPromise;
 }
 
+// One loaded document per URL, shared by the inline reader and the full-screen viewer.
+const docCache = new Map();
+function getDoc(src, onProgress) {
+  if (!docCache.has(src)) {
+    const p = loadPdfJs().then((pdfjs) => {
+      const task = pdfjs.getDocument({ url: src });
+      task.onProgress = (e) => onProgress && onProgress(e);
+      return task.promise;
+    });
+    p.catch(() => docCache.delete(src));
+    docCache.set(src, p);
+  }
+  return docCache.get(src);
+}
+
 const ICONS = {
-  prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>',
-  next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>',
-  minus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/></svg>',
-  plus: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
-  fit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
-  expand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>',
-  shrink: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>',
-  download: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>',
-  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
+  prev: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>',
+  next: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>',
+  minus: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14"/></svg>',
+  plus: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>',
+  fit: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>',
+  expand: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>',
+  shrink: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M3 21l7-7"/></svg>',
+  download: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>',
+  close: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
 };
 
 const ZOOM_STEPS = [0.5, 0.67, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2, 2.5, 3];
@@ -173,7 +188,8 @@ class Viewer {
   }
 
   /* ---------- Open / close ---------- */
-  async open({ src, title = '', kicker = '', filename = '', returnFocus = null }) {
+  async open({ src, title = '', kicker = '', filename = '', returnFocus = null, startPage = 1, onClose = null }) {
+    this.onClose = onClose;
     if (this.isOpen) this.close({ silent: true });
     this.isOpen = true;
     this.returnFocus = returnFocus || document.activeElement;
@@ -210,17 +226,15 @@ class Viewer {
     this.dialog.querySelector('[data-act="close"]').focus({ preventScroll: true });
 
     try {
-      const pdfjs = await loadPdfJs();
-      this.loadingTask = pdfjs.getDocument({ url: src });
-      this.loadingTask.onProgress = ({ loaded, total }) => {
+      const doc = await getDoc(src, ({ loaded, total }) => {
         if (total) this.ref.loadingText.textContent = `Loading issue… ${Math.round((loaded / total) * 100)}%`;
-      };
-      const doc = await this.loadingTask.promise;
-      if (!this.isOpen) { doc.destroy(); return; }
+      });
+      if (!this.isOpen) return;
       this.doc = doc;
       await this._createPages();
       this.ref.loading.hidden = true;
       this._observe();
+      if (startPage > 1) this.goTo(startPage, { instant: true });
     } catch (err) {
       if (!this.isOpen) return;
       console.error('[HivePdfViewer]', err);
@@ -234,8 +248,7 @@ class Viewer {
     this.isOpen = false;
     this.observer?.disconnect();
     for (const p of this.pages) p.renderTask?.cancel();
-    this.loadingTask?.destroy();
-    this.loadingTask = null;
+    const lastPage = this.current;
     this.doc = null;
     this.pages = [];
     this.ref.pages.innerHTML = '';
@@ -259,6 +272,8 @@ class Viewer {
     if (!silent && this.returnFocus && document.contains(this.returnFocus)) {
       this.returnFocus.focus({ preventScroll: true });
     }
+    const cb = this.onClose; this.onClose = null;
+    if (cb) cb(lastPage);
   }
 
   toggleExpanded() {
@@ -422,6 +437,163 @@ class Viewer {
   }
 }
 
+
+/* ==========================================================================
+   Inline reader: a page-by-page PDF window placed where the issue cover was.
+   Markup:
+     <div data-hive-pdf-inline data-pdf-src="…" data-pdf-title="…"
+          data-pdf-kicker="…" data-pdf-filename="…" data-pdf-poster="cover.png"></div>
+   ========================================================================== */
+class InlineReader {
+  constructor(host) {
+    this.host = host;
+    this.src = host.dataset.pdfSrc;
+    this.opts = {
+      src: this.src,
+      title: host.dataset.pdfTitle || '',
+      kicker: host.dataset.pdfKicker || '',
+      filename: host.dataset.pdfFilename || '',
+    };
+    this.doc = null;
+    this.page = 1;
+    this.total = 0;
+    this.renderToken = 0;
+    this._build();
+    this._lazyLoad();
+  }
+
+  _build() {
+    const h = this.host;
+    const label = this.opts.title ? `Read ${this.opts.title}` : 'Read issue';
+    h.classList.add('hpv-inline');
+    h.setAttribute('role', 'region');
+    h.setAttribute('aria-roledescription', 'PDF reader');
+    h.setAttribute('aria-label', label);
+    const poster = h.dataset.pdfPoster;
+    h.innerHTML = `
+      <div class="hpv-inline-stage" data-ref="stage" tabindex="0" aria-live="polite">
+        <div class="hpv-inline-sheet" data-ref="sheet">
+          ${poster ? `<img class="hpv-inline-poster" data-ref="poster" alt="" src="${poster}">` : ''}
+        </div>
+        <div class="hpv-inline-loading" data-ref="loading"><div class="hpv-spinner"></div></div>
+        <button type="button" class="hpv-inline-nav hpv-inline-prev" data-act="prev" aria-label="Previous page">${ICONS.prev}</button>
+        <button type="button" class="hpv-inline-nav hpv-inline-next" data-act="next" aria-label="Next page">${ICONS.next}</button>
+      </div>
+      <div class="hpv-inline-bar">
+        <span class="hpv-inline-count" data-ref="count">1 / –</span>
+        <input class="hpv-inline-range" data-ref="range" type="range" min="1" max="1" value="1" aria-label="Go to page">
+        <a class="hpv-inline-tool" data-ref="download" href="${this.src}" download="${this.opts.filename}" aria-label="Download PDF" title="Download PDF">${ICONS.download}</a>
+        <button type="button" class="hpv-inline-tool" data-act="expand" aria-label="Open full screen" title="Full screen">${ICONS.expand}</button>
+      </div>`;
+    this.ref = {};
+    h.querySelectorAll('[data-ref]').forEach((el) => (this.ref[el.dataset.ref] = el));
+
+    h.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-act]');
+      if (!b) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (b.dataset.act === 'prev') this.show(this.page - 1, -1);
+      else if (b.dataset.act === 'next') this.show(this.page + 1, 1);
+      else if (b.dataset.act === 'expand') this.expand(b);
+    });
+    // Click on the page itself also opens the large viewer (like a flipbook's zoom).
+    this.ref.sheet.addEventListener('click', () => this.doc && this.expand(this.ref.stage));
+    this.ref.range.addEventListener('input', () => this.show(Number(this.ref.range.value), 0));
+    this.ref.stage.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); this.show(this.page + 1, 1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); this.show(this.page - 1, -1); }
+      else if (e.key === 'Enter') { e.preventDefault(); this.expand(this.ref.stage); }
+    });
+    // Swipe on touch screens
+    let x0 = null, y0 = null;
+    this.ref.stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+    this.ref.stage.addEventListener('touchend', (e) => {
+      if (x0 == null) return;
+      const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy) * 1.5) this.show(this.page + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1);
+    }, { passive: true });
+    let rt;
+    window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => this.doc && this.show(this.page, 0, true), 150); });
+    this._updateUi();
+  }
+
+  _lazyLoad() {
+    const start = () => { io && io.disconnect(); this.load(); };
+    const io = 'IntersectionObserver' in window
+      ? new IntersectionObserver((en) => en.some((x) => x.isIntersecting) && start(), { rootMargin: '400px' })
+      : null;
+    if (io) io.observe(this.host); else start();
+  }
+
+  async load() {
+    if (this.loading) return;
+    this.loading = true;
+    try {
+      this.doc = await getDoc(this.src);
+      this.total = this.doc.numPages;
+      this.ref.range.max = String(this.total);
+      const first = await this.doc.getPage(1);
+      const vp = first.getViewport({ scale: 1 });
+      this.ref.stage.style.setProperty('--hpv-ratio', `${vp.width} / ${vp.height}`);
+      await this.show(1, 0, true);
+    } catch (err) {
+      console.error('[HivePdfViewer inline]', err);
+      this.ref.loading.innerHTML = '<span class="hpv-inline-error">Preview unavailable. Use Download PDF.</span>';
+    }
+  }
+
+  async show(n, dir = 0, force = false) {
+    if (!this.doc) return;
+    n = Math.max(1, Math.min(this.total, n));
+    if (n === this.page && !force) return;
+    this.page = n;
+    this._updateUi();
+    const token = ++this.renderToken;
+    const page = await this.doc.getPage(n);
+    if (token !== this.renderToken) return;
+    const sheet = this.ref.sheet;
+    const cssW = sheet.clientWidth || this.ref.stage.clientWidth;
+    const vp1 = page.getViewport({ scale: 1 });
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const vp = page.getViewport({ scale: (cssW / vp1.width) * dpr });
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.floor(vp.width);
+    canvas.height = Math.floor(vp.height);
+    canvas.className = 'hpv-inline-canvas';
+    try {
+      await page.render({ canvasContext: canvas.getContext('2d'), viewport: vp }).promise;
+    } catch (e) { return; }
+    if (token !== this.renderToken) return;
+    if (dir) canvas.classList.add(dir > 0 ? 'hpv-enter-next' : 'hpv-enter-prev');
+    sheet.querySelectorAll('canvas, .hpv-inline-poster').forEach((el) => el.remove());
+    sheet.appendChild(canvas);
+    this.ref.loading.hidden = true;
+    // warm up neighbours
+    [n + 1, n - 1].forEach((k) => k >= 1 && k <= this.total && this.doc.getPage(k));
+  }
+
+  _updateUi() {
+    const t = this.total || '–';
+    this.ref.count.textContent = `${this.page} / ${t}`;
+    this.ref.range.value = String(this.page);
+    this.host.querySelector('[data-act="prev"]').disabled = this.page <= 1;
+    this.host.querySelector('[data-act="next"]').disabled = !this.total || this.page >= this.total;
+    const pct = this.total > 1 ? ((this.page - 1) / (this.total - 1)) * 100 : 0;
+    this.ref.range.style.setProperty('--hpv-fill', `${pct}%`);
+  }
+
+  expand(returnFocus) {
+    HivePdfViewer.open({
+      ...this.opts,
+      returnFocus,
+      startPage: this.page,
+      onClose: (lastPage) => lastPage && this.show(lastPage, 0),
+    });
+  }
+}
+
 let instance = null;
 export const HivePdfViewer = {
   open(opts) {
@@ -459,7 +631,7 @@ document.addEventListener('click', (e) => {
 
 // Deep link: page.html#read-issue opens the viewer for the first trigger on the page.
 if (location.hash === HASH) {
-  const t = document.querySelector('[data-hive-pdf-open]');
+  const t = document.querySelector('[data-hive-pdf-open], [data-hive-pdf-inline]');
   if (t) {
     history.replaceState(null, '', location.pathname + location.search);
     HivePdfViewer.open(optsFrom(t));
@@ -467,3 +639,6 @@ if (location.hash === HASH) {
 }
 
 window.HivePdfViewer = HivePdfViewer;
+
+// Mount inline readers
+document.querySelectorAll('[data-hive-pdf-inline]').forEach((el) => new InlineReader(el));

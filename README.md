@@ -1,4 +1,4 @@
-# The Hive: "Read issue" / "Download PDF" prototype
+# The Hive: inline issue PDF reader (prototype)
 
 A static, self-contained prototype. Open `index.html` (the Issues list) on any static host or a local web server.
 PDF.js needs the pages to be served over http(s), so opening the files with `file://` won't work.
@@ -7,8 +7,8 @@ PDF.js needs the pages to be served over http(s), so opening the files with `fil
 
 | File | What it is | What's new |
 |---|---|---|
-| `index.html` | Copy of the live **Issues** tab (`/search?tab=2`) | On the "Volume 2 - 2026, Issue 1" card: **Read issue** and **Download PDF**, next to the existing **Read more** |
-| `issue.html` | Copy of the live issue page (`/issues/6936a2fee80c8a209e4dfdb0/detail`) | **Read issue** and **Download PDF** in the existing (empty) `.button-group` under the issue title, plus a "PDF · 40 pages · 2.6 MB" line |
+| `index.html` | Copy of the live **Issues** tab (`/search?tab=2`) | On the "Volume 2 - 2026, Issue 1" card, an inline PDF reader replaces the cover image. **Read more** stays as the link to the issue page |
+| `issue.html` | Copy of the live issue page (`/issues/6936a2fee80c8a209e4dfdb0/detail`) | The same inline PDF reader replaces the cover image on the left |
 
 Navigation between the two pages: **Issues** in the header/drawer → `index.html`; **Read more** on the demo card and the
 "Volume 2 - 2026, Issue 1" link on each article → `issue.html`. All other links go to the live site. Nothing is written to it.
@@ -21,34 +21,37 @@ Everything the team needs is in `assets/hive-pdf-viewer/`:
 - `hive-pdf-viewer.css` has every class prefixed with `hpv-` and reuses the site's colours and fonts.
 - `pdfjs/` holds pdfjs-dist 4.10.38 (legacy build, for older Safari), Apache-2.0.
 
-Trigger markup (the same on both pages):
+Inline reader markup (it goes where `<img class="issue-image">` was):
 
 ```html
-<button type="button" class="ant-btn ant-btn-primary hpv-btn-icon hpv-btn-read"
-        data-hive-pdf-open
-        data-pdf-src="/path/to/issue.pdf"
-        data-pdf-title="Volume 2 - 2026, Issue 1"
-        data-pdf-kicker="Issue June 2026"
-        data-pdf-filename="The-Hive-Volume-2-2026-Issue-1.pdf">Read issue</button>
-<a class="ant-btn ant-btn-default hpv-btn-icon hpv-btn-download" href="/path/to/issue.pdf" download>Download PDF</a>
+<div data-hive-pdf-inline
+     data-pdf-src="/path/to/issue.pdf"
+     data-pdf-title="Volume 2 - 2026, Issue 1"
+     data-pdf-kicker="Issue June 2026"
+     data-pdf-filename="The-Hive-Volume-2-2026-Issue-1.pdf"
+     data-pdf-poster="/path/to/cover.png"></div>
+<script type="module" src="assets/hive-pdf-viewer/hive-pdf-viewer.js"></script>
 ```
 
-In React (the live site uses React + Ant Design), import the module and call
-`HivePdfViewer.open({ src, title, kicker, filename, returnFocus })` from the button's `onClick`.
+In React, render the same `div` and mount it with the module. The module also exports
+`HivePdfViewer.open({ src, title, kicker, filename, startPage })` for the full-screen view.
+
+Layout note: the cover image used to stretch the issue page container, because of its intrinsic width.
+The CSS keeps `.issue-main-content > .ant-row` at full width so the layout stays the same.
 
 The new markup in the HTML pages is wrapped in `<!-- ===== NEW ... ===== -->` comments.
 
-### Behaviour
+### Behaviour (modelled on the BOA flipbook example)
 
-- Opens as a large modal over the current page. On phones it is full-screen.
-- The toolbar shows the issue date and title, previous/next, a page field ("3 / 40") with a reading-progress line, zoom − / + / fit page, Download PDF, expand, and close.
-- Pages render lazily as you scroll, at HiDPI resolution.
-- You can close it with the ✕ button, Esc, a click on the dark backdrop, or the browser/phone **Back** button. The viewer adds a `#read-issue` history entry for this.
-- After closing, the scroll position is restored and focus returns to the "Read issue" button.
-- The focus stays inside the viewer while it is open. Arrow keys and PageUp/PageDown turn pages.
-- `page.html#read-issue` opens the viewer straight away, so you can share a link that opens the issue.
-- If the browser can't render the PDF, the viewer shows a Download PDF button instead.
-- Both pages use the same component and the same PDF file.
+- **Inline reader** in place of the cover. It shows one page at a time. Before the PDF loads, it shows the cover image.
+  - Page through it with the ‹ › arrows on the page, the keyboard (← →, when the reader has focus), or a swipe on touch screens.
+  - The bottom bar has a "3 / 40" counter, a slider for jumping to any page, **Download PDF**, and **Full screen**.
+  - The PDF loads only when the reader gets near the viewport. Neighbouring pages are pre-fetched.
+- **Full screen** (the expand icon, or a click on the page) opens the large viewer at the same page. It has a continuous page scroll, zoom and Download PDF.
+  - Close it with ✕, Esc, a click on the backdrop, or the browser/phone **Back** button.
+  - After closing, the page keeps its scroll position, and the inline reader jumps to the page you were reading.
+- Both pages use the same component and the same PDF. The PDF is loaded once and shared between the inline and full-screen views.
+- `issue.html#read-issue` opens the full-screen view straight away, so you can share it as a link.
 
 ## Prototype-only parts (do not integrate)
 
@@ -59,5 +62,5 @@ The new markup in the HTML pages is wrapped in `<!-- ===== NEW ... ===== -->` co
 ## Proposals (not confirmed details)
 
 - No issue-level PDF exists on the site today. Where the file comes from (uploaded per issue in the admin, or generated from the article PDFs) still needs a decision.
-- Button labels: "Read issue" opens the PDF, and "Read more" opens the issue page. The book and download icons are there to tell them apart.
-- On the Issues list, the new actions are shown only on the demo issue. In production they would appear on every issue that has a PDF.
+- On the Issues list, the reader replaces the cover only on the demo issue. In production it would do this on every issue that has a PDF, and show the plain cover for issues without one.
+- The reader is the same width as the cover was (about 350px on desktop), so small text is readable only in full screen. A wider left column is an option, but it would change the current layout.
